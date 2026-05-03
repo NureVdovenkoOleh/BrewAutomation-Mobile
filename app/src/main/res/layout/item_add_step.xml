@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginBottom="10dp"
+    android:weightSum="10"> <EditText
+    android:id="@+id/etStepTemp"
+    android:layout_width="0dp"
+    android:layout_height="50dp"
+    android:layout_weight="4"
+    android:hint="Темп (°C)"
+    android:inputType="number"
+    android:layout_marginEnd="8dp"
+    android:backgroundTint="#4CAF50" />
+
+    <EditText
+        android:id="@+id/etStepTime"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_weight="4"
+        android:hint="Час (хв)"
+        android:inputType="number"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="#4CAF50" />
+
+    <Button
+        android:id="@+id/btnRemoveStep"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_weight="2"
+        android:text="X"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#F44336"
+        android:textStyle="bold" />
+</LinearLayout>
